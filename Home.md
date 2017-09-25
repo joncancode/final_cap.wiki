@@ -1,1 +1,3 @@
-Welcome to the final_cap wiki!
+* Project Manager: Jon
+* Product Manager: Dan
+* Design Lead: Dave
